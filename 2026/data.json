@@ -5,14 +5,10 @@
   "dny": [
     {
       "den": 1,
-      "nazev": "Sofi v bílém rámečku",
-      "ukol": "Oprášit po roce Instax, vyrazit na obchůzku za sousedovic Sofi, pořádně ji podrbat za uchem a vyfotit ji (nebo vás dvě spolu) na památku. Na bílý okraj připsat její jméno a rok.",
-      "alternativa": {
-        "nazev": "Keramický čaj o páté",
-        "ukol": "Udělat si odpolední čajový dýchánek do vlastnoručně vyrobeného hrníčku a na půl hodiny hodit nohy nahoru bez výčitek."
-      },
-      "heslo": "ramecek",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
+      "nazev": "Sofie v bílém rámečku",
+      "ukol": "Po roce vytáhnout Instax, najít sousedovic Sofí, nechat si olíznout mozek a vyfotit se s ní na zkoušku, jestli nám Instax vůbec ještě funguje. 😅",
+      "heslo": "fotka",
+      "skrys": "První dílek je schovaný pod naší karafou na ponchu..."
     },
     {
       "den": 2,
@@ -31,7 +27,7 @@
     {
       "den": 4,
       "nazev": "Karetní duel",
-      "ukol": "Dát si večerní odvetu v Žolících nebo Kanastě jeden na jednoho. Vítěz vybírá film nebo hudbu na další večer.",
+      "ukol": "Dát si večerní odvetu v Žolících. Hrajeme tak dlouho, dokud mě neporazíš.",
       "heslo": "zolik",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
