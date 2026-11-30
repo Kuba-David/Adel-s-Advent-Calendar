@@ -5,71 +5,67 @@
   "dny": [
     {
       "den": 1,
-      "nazev": "Pátrání po Sofi",
-      "ukol": "Vyrazit na obchůzku kolem domu, najít sousedovic Sofi a dopřát jí pořádné podrbání za uchem.",
+      "nazev": "Sofi v bílém rámečku",
+      "ukol": "Oprášit po roce Instax, vyrazit na obchůzku za sousedovic Sofi, pořádně ji podrbat za uchem a vyfotit ji (nebo vás dvě spolu) na památku. Na bílý okraj připsat její jméno a rok.",
       "alternativa": {
-        "nazev": "Kávová degustace",
-        "ukol": "Ráno u čerstvého šálku kávy se zavřenýma očima tipnout, jestli v chuti dominuje spíš čokoláda, oříšky, nebo ovoce."
+        "nazev": "Keramický čaj o páté",
+        "ukol": "Udělat si odpolední čajový dýchánek do vlastnoručně vyrobeného hrníčku a na půl hodiny hodit nohy nahoru bez výčitek."
       },
-      "heslo": "drbani",
+      "heslo": "ramecek",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 2,
-      "nazev": "Portugalská pětiminutovka",
-      "ukol": "Použít během dne v běžné domácí konverzaci pět portugalských slov nebo celých vět místo češtiny.",
-      "heslo": "obrigada",
+      "nazev": "Klášterní herbář",
+      "ukol": "Vybrat nebo namíchat čaj na dnešní večer a vymyslet mu vznešený středověký název i léčivý účinek (např. Odvar proti drakům a studeným nohám).",
+      "heslo": "lektvar",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 3,
-      "nazev": "Slepý test v kuchyni",
-      "ukol": "Se zavřenýma očima ochutnat tři vybrané suroviny ze spíže nebo lednice a všechny tři neomylně poznat.",
-      "heslo": "jazyk",
+      "nazev": "Deset otázek",
+      "ukol": "Myslet na jedno konkrétní místo na Madeiře, kde jste spolu byli. Druhý má 10 otázek (ano/ne), aby uhodl, o jaké místo jde.",
+      "heslo": "vzpominka",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 4,
       "nazev": "Karetní duel",
-      "ukol": "Dát si večerní odvetu v Žolících nebo Kanastě jeden na jednoho. Vítěz vybírá film na další večer.",
+      "ukol": "Dát si večerní odvetu v Žolících nebo Kanastě jeden na jednoho. Vítěz vybírá film nebo hudbu na další večer.",
       "heslo": "zolik",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 5,
       "milnik": true,
-      "nazev": "Kořist z levády",
-      "ukol": "Projít se podél levády a přinést domů čerstvé bobkové listy do kuchyně, nebo aspoň fotku z vavřínového lesa.",
-      "alternativa": {
-        "nazev": "Offline hodinka",
-        "ukol": "Odložit na dvě hodiny večer telefony vedle do pokoje, pustit hudbu a jen tak relaxovat."
-      },
-      "heslo": "vavrin",
+      "nazev": "Funchalská světýlka",
+      "ukol": "Udělat si slavnostní odbočku z adventní trasy přímo do rozzářeného Funchalu, projít si večerní vánoční výzdobu a nasát ostrovní sváteční atmosféru. Instax do kapsy a jeden společný portrét pod světýlky!",
+      "heslo": "luzes",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 6,
-      "nazev": "Botanický úlovek",
-      "ukol": "Najít během procházky tři různé kvetoucí rostliny, které by v prosinci ve střední Evropě neměly šanci.",
+      "nazev": "Banánová džungle",
+      "ukol": "Projít se banánovou stezkou v Madaleně do Mar a najít ten největší trs banánů v celém údolí.",
       "alternativa": {
-        "nazev": "Masážní směna",
-        "ukol": "Dopřát si navzájem patnáctiminutovou masáž zad a krku po celém dni u háčkování a obrazovek."
+        "nazev": "Domácí kino v hnízdě",
+        "ukol": "Postavit na gauči maximální hnízdo z dek a polštářů, připravit do keramických misek večerní zobání a pustit si vybraný film."
       },
-      "heslo": "strelicie",
+      "heslo": "banan",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 7,
-      "nazev": "Kávová degustace",
-      "ukol": "Ráno u čerstvého šálku kávy se zavřenýma očima tipnout, jestli v chuti dominuje spíš čokoláda, oříšky, nebo ovoce.",
-      "heslo": "espresso",
+      "nazev": "Čajová alchymie",
+      "ukol": "Se zavřenýma očima přivonět ke třem různým čajům ze své nové zásoby a neomylně poznat, který je který.",
+      "heslo": "bylinka",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 8,
-      "nazev": "Masážní směna",
-      "ukol": "Dopřát si navzájem patnáctiminutovou masáž zad a krku po celém dni u háčkování a obrazovek.",
-      "heslo": "uleva",
+      "nazev": "Podpis mistryně",
+      "ukol": "Navrhnout nebo vylepšit malou značku, razítko či logo, kterým budeš podepisovat své keramické kousky a háčkované tašky.",
+      "heslo": "znacka",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
@@ -99,51 +95,51 @@
       "den": 12,
       "milnik": true,
       "nazev": "Křest ohněm",
-      "ukol": "Užít si svůj první trh v Jardim do Mar, dát se do řeči aspoň s jedním místním nebo turistou a večer to oslavit.",
+      "ukol": "Užít si svůj první trh v Jardim do Mar, dát se do řeči aspoň s jedním místním nebo turistou a večer to pořádně oslavit. Bonus: cvaknout rozložený stánek na Instax, ať premiéra nezmizí z alba.",
       "heslo": "jardim",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 13,
-      "nazev": "Prosincové otužování",
-      "ukol": "Smočit v Calhetě nohy v oceánu aspoň po kotníky a vydržet ve vodě rovných deset vteřin.",
+      "nazev": "Klášterní ticho",
+      "ukol": "Vyrazit k levádě nebo na vyhlídku, najít místo, kde není slyšet jediné auto, a pět minut tam jen vnímat ticho, vítr nebo vodu.",
       "alternativa": {
-        "nazev": "Offline hodinka",
-        "ukol": "Odložit na dvě hodiny večer telefony vedle do pokoje, pustit hudbu a jen tak relaxovat."
+        "nazev": "Čaj při svíčkách",
+        "ukol": "Zhasnout večer všechna velká světla, zapálit svíčky a vypít si konvičku čaje v naprostém klidu."
       },
-      "heslo": "brrr",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
-    },
-    {
-      "den": 14,
-      "nazev": "Offline hodinka",
-      "ukol": "Odložit na dvě hodiny večer telefony vedle do pokoje, pustit hudbu a jen tak relaxovat.",
       "heslo": "ticho",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
+      "den": 14,
+      "nazev": "Královská pokladnice",
+      "ukol": "Sednout si k dobrému čaji, vyhodnotit trh, zapsat si tři věci, co fungovaly skvěle, a jednu, kterou příště vychytáš.",
+      "heslo": "poklad",
+      "skrys": "DOPLNIT – kde je schovaná kartička"
+    },
+    {
       "den": 15,
-      "nazev": "Návrh na leden",
-      "ukol": "Načrtnout tvar nebo glazuru jednoho nového keramického kousku, nebo barevnou kombinaci další tašky na nový rok.",
-      "heslo": "glazura",
+      "nazev": "Ostrovní přípitek",
+      "ukol": "Namíchat doma nový sváteční drink (nebo nealko koktejl) z lokálních surovin a vymyslet mu vlastní název.",
+      "heslo": "saude",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 16,
-      "nazev": "Terénní skica",
-      "ukol": "Sednout si na deset minut s papírem a tužkou na vyhlídku a rychle načrtnout obrys útesů nebo vln.",
-      "alternativa": {
-        "nazev": "Karetní duel – odveta",
-        "ukol": "Večerní odveta v Žolících nebo Kanastě jeden na jednoho. Vítěz vybírá film na další večer."
-      },
-      "heslo": "utes",
+      "nazev": "Vánoční vůně domova",
+      "ukol": "Povařit na sporáku v malém hrnci vodu se skořicí, hřebíčkem a slupkou z místního pomeranče, aby celý byt zavoněl Vánocemi.",
+      "heslo": "vune",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 17,
-      "nazev": "Kurátorka vzpomínek",
-      "ukol": "Projít společně fotky v telefonu za poslední měsíce na ostrově a vybrat pět nejlepších momentek k vytištění.",
-      "heslo": "momentka",
+      "nazev": "Pátrání po betlému",
+      "ukol": "Najít ve vesnici nebo ve městě tradiční madeirský vánoční betlém (lapinha) postavený do schodů nebo v jeskyni.",
+      "alternativa": {
+        "nazev": "Lázně pro ruce",
+        "ukol": "Dopřát rukám namáhaným hlínou a háčkem teplou koupel, krém a pětiminutovou masáž dlaní."
+      },
+      "heslo": "lapinha",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
@@ -155,41 +151,45 @@
     },
     {
       "den": 19,
-      "nazev": "Funchalská světýlka",
-      "ukol": "Vyrazit po setmění do uliček Funchalu, projít si vánoční výzdobu a nasát ostrovní sváteční atmosféru.",
-      "heslo": "luzes",
+      "nazev": "Maják na konci světa",
+      "ukol": "Dojet k majáku v Ponta do Pargo, podívat se z nejzápadnějšího cípu ostrova na oceán a zkontrolovat, odkud dneska fouká.",
+      "alternativa": {
+        "nazev": "Čtenářský koutek",
+        "ukol": "Dopřát si půl hodiny naprostého ticha: každý si vezme knížku nebo časopis a společně si jen v klidu čtete pod dekou."
+      },
+      "heslo": "majak",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 20,
-      "nazev": "Západ slunce nad oceánem",
-      "ukol": "Sbalit mikiny nebo deku a vyrazit na podvečerní vyhlídku nad oceánem. Zůstat, dokud slunce nezapadne.",
+      "nazev": "Tradice z cukrovaru",
+      "ukol": "Zaskočit do Engenho da Calheta nebo do pekárny pro tradiční bolo de mel a rozlomit ho rukama, jak velí madeirská tradice (nikdy ne nožem!).",
       "alternativa": {
-        "nazev": "Masážní směna",
-        "ukol": "Dopřát si navzájem patnáctiminutovou masáž zad a krku po celém dni u háčkování a obrazovek."
+        "nazev": "Něco malého k čaji",
+        "ukol": "Upéct nebo připravit doma rychlou sladkou či slanou drobnost, která se bude dokonale hodit k večernímu čaji."
       },
-      "heslo": "por do sol",
+      "heslo": "med",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 21,
-      "nazev": "Ostrovní přípitek",
-      "ukol": "Namíchat doma nový sváteční drink z lokálních surovin a vymyslet mu vlastní název.",
-      "heslo": "saude",
+      "nazev": "Večer s fotoalbem",
+      "ukol": "Uvařit si čaj, vytáhnout fotoalbum, prolistovat starší stránky a založit nové Instax fotky z prosince s ručně psanými popisky a datem.",
+      "heslo": "album",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 22,
       "milnik": true,
       "nazev": "Vzkaz do příštího roku",
-      "ukol": "Napsat na malý papírek jednu věc, kterou se chce v novém roce naučit nebo vyrobit, a schovat ho do krabice od Carcassonne.",
+      "ukol": "Napsat na malý papírek jednu věc, kterou se chceš v novém roce naučit nebo vyrobit, a schovat ho do krabice od Carcassonne.",
       "heslo": "krabice",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 23,
       "nazev": "Pletařská dílna",
-      "ukol": "Spojit síly v kuchyni a společně uplést vánočku tak, aby v troubě držela tvar jako z učebnice.",
+      "ukol": "Spojit síly v kuchyni a společně uplést vánočku tak, aby v troubě držela tvar jako z učebnice. A mezi tím jedna bláznivá Instax fotka s moukou v ruce.",
       "heslo": "vanocka",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
@@ -197,7 +197,7 @@
       "den": 24,
       "milnik": true,
       "nazev": "Poslední brána",
-      "ukol": "Rozluštit krátkou šifru schovanou u snídaně, získat finální dílek města a slavnostně uzavřít hradby.",
+      "ukol": "Rozluštit krátkou šifru schovanou u snídaně, získat finální dílek města a slavnostně uzavřít hradby Vánočního města.",
       "heslo": "DOPLNIT – rozluštění šifry",
       "skrys": "DOPLNIT – kde je schovaná brána"
     }
@@ -206,19 +206,103 @@
   "zasobnik": [
     {
       "nazev": "Ostrovní průvodkyně",
-      "ukol": "Vybrat trasu společného výletu a ukázat přátelům místo, které je na Madeiře zaručeně dostane."
-    },
-    {
-      "nazev": "Karetní čtyřhra",
-      "ukol": "Vyzvat celou partu na večerní turnaj v Kanastě nebo Žolících a urvat aspoň jedno vítězství."
+      "ukol": "Vybrat trasu společného výletu a ukázat přátelům místo, které je na Madeiře zaručeně dostane.",
+      "heslo": "vyprava"
     },
     {
       "nazev": "Inspekce ponchy",
-      "ukol": "Vzít výpravu do lokálního podniku na ponchu nebo bolo do caco a odborně zhodnotit místní recepturu."
+      "ukol": "Vzít výpravu do lokálního podniku na ponchu nebo bolo do caco a odborně zhodnotit místní recepturu.",
+      "heslo": "poncha"
+    },
+    {
+      "nazev": "Karetní čtyřhra",
+      "ukol": "Vyzvat celou partu na večerní turnaj v Kanastě nebo Žolících a urvat aspoň jedno vítězství.",
+      "heslo": "kanasta"
     },
     {
       "nazev": "Západ slunce v partě",
-      "ukol": "Sbalit mikiny nebo deku a vytáhnout všechny na podvečerní vyhlídku nad oceánem."
+      "ukol": "Sbalit mikiny nebo deku a vytáhnout všechny na podvečerní vyhlídku nad oceánem.",
+      "heslo": "horizont"
+    },
+    {
+      "nazev": "Skupinový portrét na hradbách",
+      "ukol": "Udělat společnou fotku celé party na samospoušť (nebo na Instax!) na nějaké vyhlídce nebo kamenné zídce.",
+      "heslo": "druzina"
+    },
+    {
+      "nazev": "Západ slunce nad oceánem",
+      "ukol": "Sbalit mikiny nebo deku, vzít si do termosky dobrý čaj a vyrazit na podvečerní vyhlídku. Zůstat, dokud slunce nezapadne.",
+      "heslo": "por do sol"
+    },
+    {
+      "nazev": "Prosincové otužování",
+      "ukol": "Smočit v Calhetě nohy v oceánu aspoň po kotníky a vydržet ve vodě rovných deset vteřin.",
+      "heslo": "brrr"
+    },
+    {
+      "nazev": "Botanický úlovek",
+      "ukol": "Najít během procházky tři různé kvetoucí rostliny, které by v prosinci ve střední Evropě neměly šanci.",
+      "heslo": "strelicie"
+    },
+    {
+      "nazev": "Lovkyně barev oceánu",
+      "ukol": "Zajít k vodě a vymyslet tři básnické názvy pro odstíny modré a šedé, které dneska oceán má (jako by to byly názvy nových glazur).",
+      "heslo": "blankyt"
+    },
+    {
+      "nazev": "Nad mraky",
+      "ukol": "Vyjet nahoru na náhorní plošinu Paul da Serra, nadechnout se čerstvého horského vzduchu a podívat se na mraky shora.",
+      "heslo": "plosina"
+    },
+    {
+      "nazev": "Mlhavá výprava",
+      "ukol": "Vyjet nebo vyjít tam, kde se mraky dotýkají země, a udělat jednu tajemnou fotku jako ze středověké legendy.",
+      "heslo": "mlha"
+    },
+    {
+      "nazev": "Portugalská objednávka",
+      "ukol": "Objednat v místním podniku nebo pekárně všechno kompletně v portugalštině včetně poděkování a úsměvu.",
+      "heslo": "bom dia"
+    },
+    {
+      "nazev": "Carcassonne v realitě",
+      "ukol": "Vyfotit během jedné procházky čtyři prvky hry: cestu, vodu (řeku/levádu/oceán), kamennou zeď a kostelík či kapličku.",
+      "heslo": "mapa"
+    },
+    {
+      "nazev": "Masážní směna",
+      "ukol": "Dopřát si navzájem patnáctiminutovou masáž zad a krku po celém dni u háčkování a obrazovek.",
+      "heslo": "uleva"
+    },
+    {
+      "nazev": "Offline hodinka",
+      "ukol": "Odložit na dvě hodiny večer telefony vedle do pokoje, pustit hudbu, uvařit dobrý čaj a jen tak relaxovat.",
+      "heslo": "klid"
+    },
+    {
+      "nazev": "Kurátorka vzpomínek",
+      "ukol": "Projít společně fotky v telefonu za poslední měsíce na ostrově a vybrat pět nejlepších momentek k vytištění.",
+      "heslo": "momentka"
+    },
+    {
+      "nazev": "Tajný vzkaz",
+      "ukol": "Napsat tomu druhému krátký ruční vzkaz na papírek a nenápadně mu ho někam schovat, aby ho našel až další den.",
+      "heslo": "tajemstvi"
+    },
+    {
+      "nazev": "Kuchyňský parket",
+      "ukol": "Pustit si večer jeden oblíbený song a střihnout si v kuchyni nebo obýváku společný tanec.",
+      "heslo": "valcik"
+    },
+    {
+      "nazev": "Stavitelé bez hranic",
+      "ukol": "Vytáhnout ze zbytku krabice Carcassonne 12 náhodných kartiček (mimo kalendář) a společně z nich postavit co nejuzavřenější mapu.",
+      "heslo": "hradby"
+    },
+    {
+      "nazev": "Adventní mapa na věčnost",
+      "ukol": "Vyfotit na Instax skoro hotovou adventní mapu z Carcassonne (ideálně i s vámi dvěma nad ní), než se kartičky po Vánocích uklidí do krabice.",
+      "heslo": "pamatka"
     }
   ]
 }
