@@ -28,8 +28,8 @@
       "den": 4,
       "nazev": "Karetní duel",
       "ukol": "Dát si večerní duel v Žolících. Hrajeme tak dlouho, dokud mě neporazíš.",
-      "heslo": "zolik",
-      "skrys": "Když neprší, bundy není třeba... tak ve skříni čeká na další kapky... s tajemstvím v kapuci."
+      "heslo": "postupka",
+      "skrys": "Když neprší, bundy není třeba... tak ve skříni čeká... s tajemstvím v kapuci."
     },
     {
       "den": 5,
@@ -37,24 +37,20 @@
       "nazev": "Funchalská světýlka",
       "ukol": "Udělat si slavnostní odbočku z adventní trasy přímo do rozzářeného Funchalu, projít si večerní vánoční výzdobu a nasát ostrovní sváteční atmosféru. Instax do kapsy a jeden společný portrét pod světýlky!",
       "heslo": "luzes",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
+      "skrys": "Starý počítač ve vlastnoručně vyrobené polici si spí... dílek i přesto svědomitě hlídá!"
     },
     {
       "den": 6,
-      "nazev": "Xxx",
-      "ukol": "Xxxxxx.",
-      "alternativa": {
-        "nazev": "Domácí kino v hnízdě",
-        "ukol": "Postavit na gauči pohodlné hnízdo z dek a polštářů, připravit zobání a pustit si pohádku podle tvého výběru."
-      },
-      "heslo": "banan",
+      "nazev": "Kutilství u Pípačů",
+      "ukol": "Dát se do stavby stolu na market. Vyzkoušet, jestli je stabilní, i když je skládací, ať je čas na jeho případné vylepšení.",
+      "heslo": "jsem kutil",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
       "den": 7,
-      "nazev": "Kutilství u Pípačů",
-      "ukol": "Dát se do stavby stolu na market. Vyzkoušet, jestli je stabilní, i když je skládací, ať je čas na jeho případné vylepšení.",
-      "heslo": "jsem kutil",
+      "nazev": "Domácí kino v hnízdě",
+      "ukol": "Postavit na gauči pohodlné hnízdo z dek a polštářů, připravit zobání a pustit si pohádku podle tvého výběru.",
+      "heslo": "cozy",
       "skrys": "DOPLNIT – kde je schovaná kartička"
     },
     {
