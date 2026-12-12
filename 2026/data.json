@@ -93,14 +93,10 @@
     },
     {
       "den": 13,
-      "nazev": "Klášterní ticho",
-      "ukol": "Vyrazit k levádě nebo na vyhlídku, najít místo, kde není slyšet jediné auto, a pět minut tam jen vnímat ticho, vítr nebo vodu.",
-      "alternativa": {
-        "nazev": "Čaj při svíčkách",
-        "ukol": "Zhasnout večer všechna velká světla, zapálit svíčky a vypít si konvičku čaje v naprostém klidu."
-      },
-      "heslo": "ticho",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
+      "nazev": "Legenda z mlhy",
+      "ukol": "Během přechodu vymyslet krátkou legendu o tom, kdo nebo co za fantastickou postavu žije v mlze mezi Pico do Arieiro a Pico Ruivo. Na vrcholu ji pak Kubovi odvyprávět. Samozřejmostí je společná fotka celé družiny!",
+      "heslo": "pohádka",
+      "skrys": "Před kafem, za kafem, pod kafem nikdo nesmí stát, nebo nebude pokračování cesty."
     },
     {
       "den": 14,
