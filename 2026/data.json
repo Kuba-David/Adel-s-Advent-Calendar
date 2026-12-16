@@ -121,14 +121,14 @@
     },
     {
       "den": 17,
-      "nazev": "Pátrání po betlému",
-      "ukol": "Najít ve vesnici nebo ve městě tradiční madeirský vánoční betlém (lapinha) postavený do schodů nebo v jeskyni.",
+      "nazev": "Poselství větru",
+      "ukol": "Postavit se u břehu čelem do větru a pošeptat do něj jedno přání na příští rok, ať ho vítr odnese přes oceán.",
       "alternativa": {
-        "nazev": "Lázně pro ruce",
-        "ukol": "Dopřát rukám namáhaným hlínou a háčkem teplou koupel, krém a pětiminutovou masáž dlaní."
+        "nazev": "Háčkovaná ozdoba",
+        "ukol": "Zkusit uháčkovat jednu malou vánoční ozdobu, třeba hvězdičku, zvoneček nebo vločku, a pověsit ji na krb."
       },
-      "heslo": "lapinha",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
+      "heslo": "make a wish",
+      "skrys": "Jističe jistě jistí i tvé další kroky při tvém dobrodružství."
     },
     {
       "den": 18,
