@@ -139,14 +139,10 @@
     },
     {
       "den": 19,
-      "nazev": "Maják na konci světa",
-      "ukol": "Dojet k majáku v Ponta do Pargo, podívat se z nejzápadnějšího cípu ostrova na oceán a zkontrolovat, odkud dneska fouká.",
-      "alternativa": {
-        "nazev": "Čtenářský koutek",
-        "ukol": "Dopřát si půl hodiny naprostého ticha: každý si vezme knížku nebo časopis a společně si jen v klidu čtete pod dekou."
-      },
-      "heslo": "majak",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
+      "nazev": "Den jako z pohádky",
+      "ukol": "Pyžamový den bez plánů: zalézt pod deku, pustit si české pohádky a nechat se hýčkat, zatímco se v troubě peče vánočka. Úkol je splněn, až ochutnáš první plátek ještě teplé vánočky.",
+      "heslo": "žerty a čerty",
+      "skrys": "Oknem vyhlíží cestička... a čeká na tvoje další krůčky po ní."
     },
     {
       "den": 20,
