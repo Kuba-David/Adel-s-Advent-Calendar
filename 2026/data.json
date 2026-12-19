@@ -146,14 +146,10 @@
     },
     {
       "den": 20,
-      "nazev": "Tradice z cukrovaru",
-      "ukol": "Zaskočit do Engenho da Calheta nebo do pekárny pro tradiční bolo de mel a rozlomit ho rukama, jak velí madeirská tradice (nikdy ne nožem!).",
-      "alternativa": {
-        "nazev": "Něco malého k čaji",
-        "ukol": "Upéct nebo připravit doma rychlou sladkou či slanou drobnost, která se bude dokonale hodit k večernímu čaji."
-      },
-      "heslo": "med",
-      "skrys": "DOPLNIT – kde je schovaná kartička"
+      "nazev": "Objevitelka levád",
+      "ukol": "Vyrazit společně na dobrodružnou výpravu a objevit novou levádu u Boaventury.",
+      "heslo": "na severu",
+      "skrys": "Dnes netřeba hledati... Kuby se na něj zeptej a dílek ti i s pusou předá 🤭"
     },
     {
       "den": 21,
