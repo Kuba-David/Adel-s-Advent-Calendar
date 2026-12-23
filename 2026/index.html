@@ -113,13 +113,17 @@
 
     .kicker { font-family: "Alegreya SC", serif; font-weight: 700; color: var(--ink-soft); font-size: 14px; letter-spacing: .08em; margin: 0 70px 4px 0; }
     .sheet h2 { font-family: "Alegreya SC", serif; font-weight: 800; font-size: 27px; line-height: 1.1; margin: 0 70px 14px 0; }
-    .task { font-size: 19px; margin: 0 0 16px; }
+    .task { font-variant-numeric: lining-nums; font-size: 19px; margin: 0 0 16px; }
     .task::first-letter { font-family: "Alegreya SC", serif; font-weight: 800; font-size: 3.3em; float: left; line-height: .74; margin: 6px 2px 0 -1px; color: var(--seal); }
     .rule { border: 0; height: 10px; margin: 18px 0 14px; background: radial-gradient(circle, var(--parchment-edge) 2px, transparent 2.5px) center/14px 10px repeat-x; opacity: .9; }
     .muted { color: var(--ink-soft); font-style: italic; }
 
     .planb { display: inline-flex; align-items: center; gap: 6px; margin: -4px 0 6px; padding: 6px 12px; border-radius: 999px; border: 1.5px dashed var(--ink-soft); background: rgba(255,255,255,.25); color: var(--ink); font: 600 15px "Alegreya", serif; cursor: pointer; }
     .planb[aria-pressed="true"] { background: #cfe0f0; border-style: solid; border-color: #4f7aa3; }
+
+    .hint { margin: 0 0 4px; }
+    .hint .planb { margin: 0; }
+    .hint p { margin: 10px 0 0; font-style: italic; color: var(--ink-soft); }
 
     /* --- heslo --- */
     form.pass { display: flex; flex-direction: column; gap: 10px; }
@@ -307,6 +311,11 @@
         <h2>${esc(title)}</h2>
         ${alt ? `<button class="planb" id="planb" aria-pressed="${useB ? "true" : "false"}">${useB ? "☀️ Zpět na původní úkol" : "🌧️ Nepřeje počasí? Plán B"}</button>` : ""}
         <p class="task">${esc(task)}</p>
+        ${day.napoveda && !isDone ? `
+          <div class="hint">
+            <button class="planb" id="hint" type="button" aria-expanded="false" aria-controls="hint-text">🗝️ Nápověda</button>
+            <p id="hint-text" hidden>${esc(day.napoveda)}</p>
+          </div>` : ""}
         <hr class="rule">
         ${isDone ? `
           <div class="reveal">
@@ -324,6 +333,12 @@
 
       const pb = $("planb");
       if (pb) pb.onclick = () => { planB[n] = !planB[n]; renderSheet(n, true); };
+      const hint = $("hint");
+      if (hint) hint.onclick = () => {
+        const t = $("hint-text");
+        t.hidden = !t.hidden;
+        hint.setAttribute("aria-expanded", String(!t.hidden));
+      };
       const form = $("pass");
       if (form) form.onsubmit = (e) => { e.preventDefault(); tryUnlock(n); };
     }

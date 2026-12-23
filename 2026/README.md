@@ -25,6 +25,8 @@ Jeden den vypadá takhle:
 }
 ```
 - `alternativa` je nepovinná. Když ji smažeš, tlačítko „Plán B“ zmizí.
+- `napoveda` je nepovinná. Pod úkolem se objeví tlačítko „Nápověda“, které text ukáže až po ťuknutí.
+- Nový řádek v textu se píše jako `\n`.
 - `"milnik": true` přidá dni zlatou pečeť.
 - `heslo` může být i víc možností: `"heslo": ["sofi", "pejsek"]`.
 - `zasobnik` dole v souboru appka nezobrazuje. Jsou tam úkoly do zásoby (na návštěvu), které můžeš zkopírovat do libovolného dne.
