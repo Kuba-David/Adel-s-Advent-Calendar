@@ -178,7 +178,7 @@
       "milnik": true,
       "nazev": "Poslední brána",
       "ukol": "Rozluštit krátkou šifru schovanou u snídaně, získat finální dílek města a slavnostně uzavřít hradby Vánočního města.",
-      "heslo": "DOPLNIT – rozluštění šifry",
+      "heslo": ["naše vánoce", "naševánoce"],
       "skrys": "DOPLNIT – kde je schovaná brána"
     }
   ],
